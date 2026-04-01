@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘運勢占卜</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container floating">
+        <header>
+            <h1>✨ 星象神諭 ✨</h1>
+            <p>閉上雙眼，在心中默念你的問題，然後點擊下方按鈕，抽取今日運勢。</p>
+        </header>
+
+        <main>
+            <div id="start-section" class="section active">
+                <button id="draw-btn" class="mystic-btn">抽取運勢</button>
+            </div>
+
+            <div id="result-section" class="section hidden">
+                <div class="card glass-effect">
+                    <div class="fortune-header">
+                        <span id="fortune-type" class="badge">--</span>
+                        <h2 id="fortune-level">--</h2>
+                    </div>
+                    <div class="fortune-body">
+                        <p id="fortune-desc" class="description">正在為您解讀星象...</p>
+                        <hr>
+                        <p id="fortune-quote" class="quote">...</p>
+                    </div>
+                </div>
+                <button id="redraw-btn" class="mystic-btn outline">再占卜一次</button>
+            </div>
+        </main>
+        
+        <!-- Canvas 用於繪製背景星空粒子 -->
+        <canvas id="bg-canvas"></canvas>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
